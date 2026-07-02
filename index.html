@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Stroke Diagnosis ML Model{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-text col-6">
+            <h1 class="hero-title animate-fade-in">
+                MACHINE LEARNING MODEL FOR ACCURATE STROKE DIAGNOSIS USING CT NEUROIMAGES
+            </h1>
+            <p class="hero-subtitle animate-fade-in-delay">
+                Leveraging advanced AI technologies including EfficientNet, Vision Transformers, TabTransformer, and Graph Neural Networks for precise stroke detection and diagnosis.
+            </p>
+            <div class="hero-buttons animate-fade-in-delay-2">
+                <a href="{{ url_for('image_prediction') }}" class="btn btn-primary">
+                    <i class="fas fa-image"></i>
+                    Analyze CT Image
+                </a>
+                <a href="{{ url_for('data_prediction') }}" class="btn btn-secondary">
+                    <i class="fas fa-chart-bar"></i>
+                    Analyze Patient Data
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="brain-animation">
+                <div class="brain-pulse"></div>
+                <i class="fas fa-brain" ></i>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+    <div class="container">
+        <h2 class="section-title">Advanced Diagnostic Capabilities</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <h3>Multi-Model AI</h3>
+                <p>Combining state-of-the-art models including EfficientNet, Vision Transformers, and Graph Neural Networks for superior accuracy.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3>Real-time Analysis</h3>
+                <p>Get instant stroke risk assessments with our optimized machine learning pipeline and fast inference capabilities.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Clinical Accuracy</h3>
+                <p>Validated with clinical data achieving over 94% accuracy in stroke detection from CT neuroimages.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Model Performance Section -->
+<section class="performance">
+    <div class="container">
+        <h2 class="section-title">Model Performance Overview</h2>
+        <div class="performance-stats">
+            <div class="stat-card">
+                <div class="stat-value">97.2%</div>
+                <div class="stat-label">EfficientNet Accuracy</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">97.7%</div>
+                <div class="stat-label">ViT Accuracy</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">90.9%</div>
+                <div class="stat-label">TabTransformer Accuracy</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">97.3%</div>
+                <div class="stat-label">GNN Accuracy</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta">
+    <div class="container">
+        <h2>Ready to Get Started?</h2>
+        <p>Choose your preferred analysis method to begin stroke risk assessment.</p>
+        <div class="cta-buttons">
+            <a href="{{ url_for('image_prediction') }}" class="btn btn-large btn-primary">
+                <i class="fas fa-upload"></i>
+                Upload CT Image
+            </a>
+            <a href="{{ url_for('data_prediction') }}" class="btn btn-large btn-secondary">
+                <i class="fas fa-user-md"></i>
+                Input Patient Data
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}

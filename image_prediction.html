@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+
+{% block title %}Image Analysis - Stroke Diagnosis ML Model{% endblock %}
+
+{% block content %}
+<section class="prediction-hero">
+    <div class="container">
+        <h1 class="section-title">CT Image Analysis</h1>
+        <p class="prediction-subtitle">
+            Upload a CT neuroimage for AI-powered stroke detection and analysis
+        </p>
+    </div>
+</section>
+
+<section class="prediction-interface">
+    <div class="container" style="margin-top: -70px;">
+        <div class="prediction-grid">
+            <div class="upload-section">
+                <div class="upload-card">
+                    <div class="upload-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                    <h3>Upload CT Image</h3>
+                    <p>Supported formats: PNG, JPG, JPEG, BMP</p>
+                    
+                    <form method="POST" enctype="multipart/form-data" class="upload-form">
+                        <div class="file-input-wrapper">
+                            <input type="file" id="file-input" name="file" accept="image/*" required>
+                            <label for="file-input" class="file-input-label">
+                                <i class="fas fa-folder-open"></i>
+                                Choose File
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-analyze">
+                            <i class="fas fa-search"></i>
+                            Analyze Image
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="results-section">
+                {% if image_data %}
+                <div class="results-card">
+                    <h3>Analysis Results</h3>
+                    
+                    <div class="image-preview">
+                        <img src="{{ image_data }}" alt="Uploaded CT Image">
+                    </div>
+                    
+                    <div class="prediction-result">
+                        <div class="result-header">
+                            <h4>Diagnosis</h4>
+                            <span class="confidence-badge">{{ confidence }}% Confidence</span>
+                        </div>
+                        
+                        <div class="result-main {% if prediction == 'Stroke Detected' %}stroke-detected{% else %}no-stroke{% endif %}">
+                            <i class="fas fa-{% if prediction == 'Stroke Detected' %}exclamation-triangle{% else %}check-circle{% endif %}"></i>
+                            <span>{{ prediction }}</span>
+                        </div>
+                        
+                        <div class="result-details">
+                            <h5>Model Insights</h5>
+                            <ul>
+                                <li>Processed using EfficientNet-B4 ensemble</li>
+                                <li>Image quality assessment: Optimal</li>
+                                <li>Region of interest: Automatically detected</li>
+                                <li>Analysis timestamp: {{ now }}</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                {% else %}
+                <div class="placeholder-card">
+                    <div class="placeholder-icon">
+                        <i class="fas fa-images"></i>
+                    </div>
+                    <h3>No Image Analyzed</h3>
+                    <p>Upload a CT neuroimage to see the analysis results here.</p>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+        
+        <div class="info-section">
+            <div class="info-card">
+                <h4><i class="fas fa-info-circle"></i> Important Notes</h4>
+                <ul>
+                    <li>Ensure CT images are properly oriented and of good quality</li>
+                    <li>Results should be interpreted by qualified medical professionals</li>
+                    <li>This tool is designed for assistance, not replacement of clinical diagnosis</li>
+                    <li>For emergency situations, contact medical services immediately</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

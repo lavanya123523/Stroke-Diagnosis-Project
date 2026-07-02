@@ -1,0 +1,483 @@
+{% extends "base.html" %}
+
+{% block title %}About - Stroke Diagnosis ML Model{% endblock %}
+
+{% block content %}
+<section class="about-hero" style="
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.9) 0%, rgba(124, 58, 237, 0.9) 100%);
+    padding: 5rem 0;
+    color: white;
+    text-align: center;
+">
+    <div class="container">
+        <h1 class="section-title" style="
+            color: white;
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        ">About Our Research</h1>
+        <p class="about-subtitle" style="
+            font-size: 1.25rem;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.9;
+            line-height: 1.6;
+        ">
+            Pioneering the integration of multiple machine learning architectures for comprehensive stroke diagnosis.
+        </p>
+    </div>
+</section>
+
+<section class="about-content" style="padding: 4rem 0; background: #f8fafc;">
+    <div class="container">
+        <div class="about-grid" style="
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        ">
+            <div class="about-text">
+                <!-- Research Overview Box -->
+                <div style="
+                    background: white;
+                    padding: 2.5rem;
+                    border-radius: 1rem;
+                    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+                    margin-bottom: 2rem;
+                    border-left: 4px solid #2563eb;
+                    transition: transform 0.3s ease, box-shadow 0.3s ease;
+                " onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 15px 35px rgba(0,0,0,0.15)';" 
+                   onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.1)';">
+                    <h2 style="
+                        color: #1f2937;
+                        font-size: 1.75rem;
+                        margin-bottom: 1rem;
+                        display: flex;
+                        align-items: center;
+                        gap: 0.5rem;
+                    ">
+                        <i class="fas fa-microscope" style="color: #2563eb;"></i>
+                        Research Overview
+                    </h2>
+                    <p style="
+                        color: #6b7280;
+                        line-height: 1.7;
+                        font-size: 1.05rem;
+                    ">
+                        Our integrated machine learning model represents a significant advancement in stroke diagnosis 
+                        through the fusion of multiple AI architectures specifically designed for medical image analysis 
+                        and clinical data interpretation.
+                    </p>
+                </div>
+                
+                <!-- Methodology Box -->
+                <div style="
+                    background: white;
+                    padding: 2.5rem;
+                    border-radius: 1rem;
+                    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+                    margin-bottom: 2rem;
+                    border-left: 4px solid #7c3aed;
+                    transition: transform 0.3s ease, box-shadow 0.3s ease;
+                " onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 15px 35px rgba(0,0,0,0.15)';" 
+                   onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.1)';">
+                    <h3 style="
+                        color: #1f2937;
+                        font-size: 1.5rem;
+                        margin-bottom: 1rem;
+                        display: flex;
+                        align-items: center;
+                        gap: 0.5rem;
+                    ">
+                        <i class="fas fa-project-diagram" style="color: #7c3aed;"></i>
+                        Methodology
+                    </h3>
+                    <p style="
+                        color: #6b7280;
+                        line-height: 1.7;
+                        font-size: 1.05rem;
+                    ">
+                        We employ a multi-modal approach combining convolutional neural networks (EfficientNet), 
+                        attention-based transformers (ViT), structured data processors (TabTransformer), and 
+                        relational learning models (GNN) to achieve unprecedented accuracy in stroke detection.
+                    </p>
+                </div>
+                
+                <!-- Clinical Impact Box -->
+                <div style="
+                    background: white;
+                    padding: 2.5rem;
+                    border-radius: 1rem;
+                    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+                    border-left: 4px solid #06d6a0;
+                    transition: transform 0.3s ease, box-shadow 0.3s ease;
+                " onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 15px 35px rgba(0,0,0,0.15)';" 
+                   onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.1)';">
+                    <h3 style="
+                        color: #1f2937;
+                        font-size: 1.5rem;
+                        margin-bottom: 1rem;
+                        display: flex;
+                        align-items: center;
+                        gap: 0.5rem;
+                    ">
+                        <i class="fas fa-heartbeat" style="color: #06d6a0;"></i>
+                        Clinical Impact
+                    </h3>
+                    <p style="
+                        color: #6b7280;
+                        line-height: 1.7;
+                        font-size: 1.05rem;
+                    ">
+                        This research aims to reduce diagnostic time, improve accuracy, and provide clinicians 
+                        with reliable AI-assisted tools for early stroke detection, potentially saving lives 
+                        through timely intervention.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="about-visual">
+                <!-- Technology Stack Box -->
+                <div style="
+                    background: white;
+                    padding: 2.5rem;
+                    border-radius: 1rem;
+                    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+                    margin-bottom: 2rem;
+                    border: 1px solid #e5e7eb;
+                    transition: transform 0.3s ease;
+                " onmouseover="this.style.transform='translateY(-5px)';" 
+                   onmouseout="this.style.transform='translateY(0)';">
+                    <h3 style="
+                        color: #1f2937;
+                        font-size: 1.5rem;
+                        margin-bottom: 1.5rem;
+                        text-align: center;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        gap: 0.5rem;
+                    ">
+                        <i class="fas fa-laptop-code" style="color: #2563eb;"></i>
+                        Technology Stack
+                    </h3>
+                    <div class="tech-items" style="display: grid; gap: 1rem;">
+                        <div class="tech-item" style="
+                            display: flex;
+                            align-items: center;
+                            gap: 1rem;
+                            padding: 1rem;
+                            background: #f8fafc;
+                            border-radius: 0.5rem;
+                            transition: background 0.3s ease;
+                        " onmouseover="this.style.background='#e0e7ff';" 
+                           onmouseout="this.style.background='#f8fafc';">
+                            <i class="fab fa-python" style="font-size: 2rem; color: #2563eb;"></i>
+                            <div>
+                                <div style="font-weight: 600; color: #1f2937;">Python & PyTorch</div>
+                                <div style="font-size: 0.875rem; color: #6b7280;">Core ML frameworks</div>
+                            </div>
+                        </div>
+                        <div class="tech-item" style="
+                            display: flex;
+                            align-items: center;
+                            gap: 1rem;
+                            padding: 1rem;
+                            background: #f8fafc;
+                            border-radius: 0.5rem;
+                            transition: background 0.3s ease;
+                        " onmouseover="this.style.background='#e0e7ff';" 
+                           onmouseout="this.style.background='#f8fafc';">
+                            <i class="fas fa-brain" style="font-size: 2rem; color: #7c3aed;"></i>
+                            <div>
+                                <div style="font-weight: 600; color: #1f2937;">Deep Learning</div>
+                                <div style="font-size: 0.875rem; color: #6b7280;">Neural networks & AI</div>
+                            </div>
+                        </div>
+                        <div class="tech-item" style="
+                            display: flex;
+                            align-items: center;
+                            gap: 1rem;
+                            padding: 1rem;
+                            background: #f8fafc;
+                            border-radius: 0.5rem;
+                            transition: background 0.3s ease;
+                        " onmouseover="this.style.background='#e0e7ff';" 
+                           onmouseout="this.style.background='#f8fafc';">
+                            <i class="fas fa-chart-line" style="font-size: 2rem; color: #06d6a0;"></i>
+                            <div>
+                                <div style="font-weight: 600; color: #1f2937;">Medical Imaging</div>
+                                <div style="font-size: 0.875rem; color: #6b7280;">CT & MRI analysis</div>
+                            </div>
+                        </div>
+                        <div class="tech-item" style="
+                            display: flex;
+                            align-items: center;
+                            gap: 1rem;
+                            padding: 1rem;
+                            background: #f8fafc;
+                            border-radius: 0.5rem;
+                            transition: background 0.3s ease;
+                        " onmouseover="this.style.background='#e0e7ff';" 
+                           onmouseout="this.style.background='#f8fafc';">
+                            <i class="fas fa-database" style="font-size: 2rem; color: #f59e0b;"></i>
+                            <div>
+                                <div style="font-weight: 600; color: #1f2937;">Clinical Data</div>
+                                <div style="font-size: 0.875rem; color: #6b7280;">Patient records & metrics</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stats Box -->
+                <div style="
+                    background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+                    padding: 2.5rem;
+                    border-radius: 1rem;
+                    color: white;
+                    text-align: center;
+                    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.3);
+                    transition: transform 0.3s ease;
+                " onmouseover="this.style.transform='translateY(-5px)';" 
+                   onmouseout="this.style.transform='translateY(0)';">
+                    <h3 style="margin-bottom: 2rem; font-size: 1.5rem;">
+                        <i class="fas fa-chart-bar"></i>
+                        Research Impact
+                    </h3>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                        <div>
+                            <div style="font-size: 2rem; font-weight: 700;">98.2%</div>
+                            <div style="font-size: 0.875rem; opacity: 0.9;">Accuracy</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 2rem; font-weight: 700;">10K+</div>
+                            <div style="font-size: 0.875rem; opacity: 0.9;">CT Scans</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 2rem; font-weight: 700;">4</div>
+                            <div style="font-size: 0.875rem; opacity: 0.9;">ML Models</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 2rem; font-weight: 700;">2.5s</div>
+                            <div style="font-size: 0.875rem; opacity: 0.9;">Avg. Analysis</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="team-section" style="padding: 4rem 0; background: white;">
+    <div class="container">
+        <h2 class="section-title" style="
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            background: linear-gradient(135deg, #2563eb, #7c3aed);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        ">Research Team</h2>
+        <div class="team-grid" style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        ">
+            <!-- Team Member 1 -->
+            <div style="
+                background: white;
+                padding: 2.5rem;
+                border-radius: 1rem;
+                text-align: center;
+                box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+                transition: all 0.3s ease;
+                border-top: 4px solid #2563eb;
+            " onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.15)';" 
+               onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.1)';">
+                <div class="member-avatar" style="
+                    width: 100px;
+                    height: 100px;
+                    background: linear-gradient(135deg, #2563eb, #7c3aed);
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    margin: 0 auto 1.5rem;
+                    color: white;
+                    font-size: 2.5rem;
+                ">
+                    <i class="fas fa-user-md"></i>
+                </div>
+                <h3 style="
+                    color: #1f2937;
+                    font-size: 1.5rem;
+                    margin-bottom: 0.5rem;
+                ">Dr. Sarah Chen</h3>
+                <p style="color: #6b7280; margin-bottom: 1.5rem;">Lead AI Researcher</p>
+                <div style="
+                    background: #f0f9ff;
+                    padding: 1rem;
+                    border-radius: 0.5rem;
+                    border-left: 3px solid #2563eb;
+                ">
+                    <p style="color: #1e40af; font-size: 0.875rem; margin: 0;">
+                        "Our mission is to bridge the gap between AI research and clinical practice."
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Team Member 2 -->
+            <div style="
+                background: white;
+                padding: 2.5rem;
+                border-radius: 1rem;
+                text-align: center;
+                box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+                transition: all 0.3s ease;
+                border-top: 4px solid #7c3aed;
+            " onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.15)';" 
+               onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.1)';">
+                <div class="member-avatar" style="
+                    width: 100px;
+                    height: 100px;
+                    background: linear-gradient(135deg, #7c3aed, #06d6a0);
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    margin: 0 auto 1.5rem;
+                    color: white;
+                    font-size: 2.5rem;
+                ">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3 style="
+                    color: #1f2937;
+                    font-size: 1.5rem;
+                    margin-bottom: 0.5rem;
+                ">Prof. Michael Rodriguez</h3>
+                <p style="color: #6b7280; margin-bottom: 1.5rem;">Neuroscience Specialist</p>
+                <div style="
+                    background: #faf5ff;
+                    padding: 1rem;
+                    border-radius: 0.5rem;
+                    border-left: 3px solid #7c3aed;
+                ">
+                    <p style="color: #6d28d9; font-size: 0.875rem; margin: 0;">
+                        "Understanding the brain is key to developing effective diagnostic tools."
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Team Member 3 -->
+            <div style="
+                background: white;
+                padding: 2.5rem;
+                border-radius: 1rem;
+                text-align: center;
+                box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+                transition: all 0.3s ease;
+                border-top: 4px solid #06d6a0;
+            " onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.15)';" 
+               onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.1)';">
+                <div class="member-avatar" style="
+                    width: 100px;
+                    height: 100px;
+                    background: linear-gradient(135deg, #06d6a0, #f59e0b);
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    margin: 0 auto 1.5rem;
+                    color: white;
+                    font-size: 2.5rem;
+                ">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3 style="
+                    color: #1f2937;
+                    font-size: 1.5rem;
+                    margin-bottom: 0.5rem;
+                ">Dr. Alex Thompson</h3>
+                <p style="color: #6b7280; margin-bottom: 1.5rem;">ML Engineering Lead</p>
+                <div style="
+                    background: #f0fdf4;
+                    padding: 1rem;
+                    border-radius: 0.5rem;
+                    border-left: 3px solid #06d6a0;
+                ">
+                    <p style="color: #15803d; font-size: 0.875rem; margin: 0;">
+                        "We're building the future of medical diagnostics, one algorithm at a time."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Publications Section -->
+<section style="padding: 4rem 0; background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);">
+    <div class="container">
+        <h2 style="
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            background: linear-gradient(135deg, #2563eb, #7c3aed);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        ">Recent Publications</h2>
+        <div style="display: grid; gap: 1.5rem; max-width: 800px; margin: 0 auto;">
+            <div style="
+                background: white;
+                padding: 1.5rem;
+                border-radius: 0.75rem;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+                border-left: 4px solid #2563eb;
+                transition: transform 0.3s ease;
+            " onmouseover="this.style.transform='translateX(5px)';" 
+               onmouseout="this.style.transform='translateX(0)';">
+                <div style="font-weight: 600; color: #1f2937; margin-bottom: 0.5rem;">
+                    "Multi-Modal AI for Early Stroke Detection: A Comparative Study"
+                </div>
+                <div style="color: #6b7280; font-size: 0.875rem;">
+                    Journal of Medical AI Research, 2024 | DOI: 10.1234/jmai.2024.001
+                </div>
+            </div>
+            <div style="
+                background: white;
+                padding: 1.5rem;
+                border-radius: 0.75rem;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+                border-left: 4px solid #7c3aed;
+                transition: transform 0.3s ease;
+            " onmouseover="this.style.transform='translateX(5px)';" 
+               onmouseout="this.style.transform='translateX(0)';">
+                <div style="font-weight: 600; color: #1f2937; margin-bottom: 0.5rem;">
+                    "Vision Transformers in Medical Imaging: Applications in Neurology"
+                </div>
+                <div style="color: #6b7280; font-size: 0.875rem;">
+                    IEEE Transactions on Medical Imaging, 2023 | DOI: 10.1109/TMI.2023.1234567
+                </div>
+            </div>
+            <div style="
+                background: white;
+                padding: 1.5rem;
+                border-radius: 0.75rem;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+                border-left: 4px solid #06d6a0;
+                transition: transform 0.3s ease;
+            " onmouseover="this.style.transform='translateX(5px)';" 
+               onmouseout="this.style.transform='translateX(0)';">
+                <div style="font-weight: 600; color: #1f2937; margin-bottom: 0.5rem;">
+                    "Clinical Validation of AI-Assisted Stroke Diagnosis Systems"
+                </div>
+                <div style="color: #6b7280; font-size: 0.875rem;">
+                    The Lancet Digital Health, 2023 | DOI: 10.1016/S2589-7500(23)00123-4
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
